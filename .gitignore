@@ -1,0 +1,9 @@
+.nexo/
+dist/server/
+dist/.openai/
+*.log
+photoasset-*.b64
+node_modules/
+.env
+.env.*
+

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101112">
+  <meta name="description" content="Explorá teclados, mouses, audífonos y micrófonos gaming en NEXO Gear.">
+  <title>NEXO Gear | Periféricos gaming</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/hero.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="mast">
+    <div class="frame top">
+      <a class="wordmark" href="#/" aria-label="NEXO Gear, inicio"><img src="assets/mark.svg" width="39" height="38" alt=""><span>NEXO<span class="gear">GEAR</span></span></a>
+      <form class="search" role="search" id="search-form">
+        <i data-icon="search"></i><input id="search" type="search" autocomplete="off" aria-label="Buscar productos o marcas" placeholder="Buscar productos, marcas y más..."><kbd>/</kbd>
+      </form>
+      <div class="tools">
+        <button class="account-tool" data-action="account" aria-label="Mi cuenta"><i data-icon="user"></i><span id="account-label">Mi cuenta</span></button>
+        <span class="top-sep"></span>
+        <button class="cart-tool" data-action="cart" aria-label="Abrir carrito"><i data-icon="bag"></i><span>Carrito</span><b class="count" id="cart-count">0</b></button>
+      </div>
+    </div>
+    <div class="nav-bar"><div class="frame nav-inner"><nav id="nav" aria-label="Categorías"></nav><span class="country"><span class="flag" aria-hidden="true">🇺🇾</span> UYU</span></div></div>
+  </header>
+  <main class="frame" id="contenido" tabindex="-1"></main>
+  <footer><div class="frame foot"><a class="wordmark" href="#/" aria-label="NEXO Gear, inicio"><img src="assets/mark.svg" width="27" height="27" alt=""><span>NEXO<span class="gear">GEAR</span></span></a><span>Periféricos gaming · Uruguay</span><button data-action="favorites"><i data-icon="heart"></i> Mis favoritos</button></div></footer>
+  <dialog id="panel" aria-labelledby="dialog-title"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript>Activá JavaScript para explorar el catálogo y usar el carrito.</noscript>
+</body>
+</html>
